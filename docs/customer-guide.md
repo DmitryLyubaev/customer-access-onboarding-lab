@@ -26,5 +26,5 @@ The lab accepts one exact user-name filter and one deactivation operation. It fo
 For example, Avery appears in the simulated Morrow directory but the portal says there is no active access. Run `node scripts/directory.mjs lookup` and check the following.
 
 - **No portal user.** Check the organisation on the directory token and the mapped `userName`. Complete provisioning and look up the record again.
-- **User is inactive.** Check the directory deactivation history. A lookup or provisioning retry preserves the inactive record. This demo supports deactivation only.
+- **User is inactive.** If lookup returns `active: false`, the portal user exists but sign-in is blocked. Retrying provisioning returns the same inactive user.
 - **User is active.** Check that the browser sign-in names the same organisation and `userName`. The same user name can occur in both organisations. Use the fixture password for the correct organisation.

@@ -10,4 +10,4 @@ Start the [local app](../README.md#run-locally) before the demo. Use two separat
 | 1:15 | Run `node scripts/directory.mjs deactivate`. Reload the Morrow page in the same window. | The simulator reports `active: false`. Reload redirects to sign-in. |
 | 1:35 | Reload the Clover page in its original window. | Clover's operations page still opens. |
 
-For a repeat from the starting state, stop the app and run `docker compose down --volumes` before starting it again. This removes the disposable lab database.
+To reset the walkthrough, stop the app and run `docker compose down --volumes`. If Docker runs in WSL, use `wsl.exe docker compose down --volumes` from PowerShell. This removes the disposable lab database. Follow the [local setup](../README.md#run-locally) to start again.
