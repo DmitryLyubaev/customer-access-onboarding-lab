@@ -1,0 +1,15 @@
+@page
+@model PortalModel
+@{
+    ViewData["Title"] = Model.OrganisationName;
+}
+<article>
+    <h1>@Model.OrganisationName operations</h1>
+    <p class="status">Access active</p>
+    <dl>
+        <dt>Signed in as</dt>
+        <dd>@User.Identity?.Name</dd>
+        <dt>Organisation</dt>
+        <dd>@Model.OrganisationName</dd>
+    </dl>
+</article>

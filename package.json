@@ -1,0 +1,12 @@
+{
+  "name": "customer-access-onboarding-lab",
+  "version": "0.1.0",
+  "private": true,
+  "engines": { "node": "24.x" },
+  "scripts": {
+    "test:e2e": "dotnet build app/AccessLab.csproj --configuration Release --nologo && playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.64.1"
+  }
+}

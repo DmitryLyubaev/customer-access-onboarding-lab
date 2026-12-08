@@ -1,0 +1,19 @@
+services:
+  postgres:
+    image: postgres:17-bookworm
+    environment:
+      POSTGRES_DB: access_lab
+      POSTGRES_USER: access_lab
+      POSTGRES_PASSWORD: local-access-demo
+    ports:
+      - "127.0.0.1:15452:5432"
+    volumes:
+      - access-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "access_lab", "-d", "access_lab"]
+      interval: 2s
+      timeout: 3s
+      retries: 20
+
+volumes:
+  access-data:

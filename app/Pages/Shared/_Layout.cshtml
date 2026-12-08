@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>@ViewData["Title"] | Operations portal</title>
+    <style>
+        :root { color-scheme: light; font-family: system-ui, sans-serif; color: #172330; background: #f2f6f7; }
+        * { box-sizing: border-box; }
+        body { margin: 0; }
+        header { background: #102f35; color: #edf9f6; }
+        header div { max-width: 66rem; margin: auto; padding: 1.15rem 1.5rem; font-weight: 650; }
+        main { max-width: 66rem; margin: auto; padding: clamp(1rem, 5vw, 3rem) 1.5rem; }
+        article { max-width: 37rem; padding: clamp(1.25rem, 4vw, 2.5rem); background: white; border: 1px solid #d3e0df; border-radius: .8rem; }
+        h1 { margin: 0 0 .8rem; line-height: 1.15; font-size: clamp(1.75rem, 5vw, 2.6rem); letter-spacing: -.035em; }
+        p { line-height: 1.55; }
+        label { display: block; margin-top: 1rem; font-weight: 650; }
+        input, select, button { font: inherit; padding: .7rem .8rem; border: 1px solid #8a9d9e; border-radius: .35rem; }
+        input, select { width: 100%; margin-top: .35rem; background: white; color: inherit; }
+        button { margin-top: 1.3rem; background: #086657; color: white; border-color: #086657; cursor: pointer; font-weight: 650; }
+        :focus-visible { outline: .18rem solid #2788a3; outline-offset: .15rem; }
+        .notice { padding: .6rem .8rem; border-left: .25rem solid #a74732; background: #fff2ee; }
+        .status { color: #065c4b; font-weight: 650; }
+        dt { font-weight: 650; }
+        dd { margin: .2rem 0 .85rem; }
+    </style>
+</head>
+<body>
+    <header><div>Operations portal</div></header>
+    <main>@RenderBody()</main>
+</body>
+</html>
